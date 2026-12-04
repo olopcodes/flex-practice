@@ -32,3 +32,21 @@ button {
     max-inline-size: calc((1280 / 16) * 1rem);
     margin: auto;
 }
+
+/* typography */
+.title {
+    font-size: clamp(2.25rem, 4vw + 1rem, 4.375rem);
+    line-height: 1.1;
+}
+
+.lead {
+    font-size: clamp(0.85rem, 1.25vw + 1rem, 2rem);
+}
+
+.text {
+    font-size: clamp(0.75rem, 1vw + 0.8rem, 1.75rem);
+}
+
+.text-light {
+    opacity: 0.6;
+}
